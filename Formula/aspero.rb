@@ -1,25 +1,25 @@
 class Aspero < Formula
   desc "Find, resolve and verify scholarly literature from the command line"
   homepage "https://github.com/transilluminate/aspero"
-  version "0.48.0"
+  version "0.49.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/transilluminate/aspero/releases/download/v0.48.0/aspero-aarch64-apple-darwin.tar.xz"
-      sha256 "aa50f68f842c29b6a550911595fbea377360da98acbd2deb60c60083e4dcc172"
+      url "https://github.com/transilluminate/aspero/releases/download/v0.49.0/aspero-aarch64-apple-darwin.tar.xz"
+      sha256 "f9344850ce569422bb2863e9af7879e5d4c818b7dc1be529ef6ac2f92df21d55"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/transilluminate/aspero/releases/download/v0.48.0/aspero-x86_64-apple-darwin.tar.xz"
-      sha256 "3d0a930522ee039008cad64704c128bef7bd335c55ee213c7f8e6b073976e49c"
+      url "https://github.com/transilluminate/aspero/releases/download/v0.49.0/aspero-x86_64-apple-darwin.tar.xz"
+      sha256 "687897bdd0737ad59f38400911ad5d11f624843943b8fb050397b0ac4abd7151"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/transilluminate/aspero/releases/download/v0.48.0/aspero-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d425d63c678804d460ccd7083e2cc44ed8027d55780e56dfdb8a1ad6c24c051e"
+      url "https://github.com/transilluminate/aspero/releases/download/v0.49.0/aspero-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "45fd6dcfbda5d8ff8d3b574161b0f0b1228fa5482dbe297ba53576ab75e4ebda"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/transilluminate/aspero/releases/download/v0.48.0/aspero-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4107ce60b3bcbc4b336d909179f54d6d6649b82998ce0cafcc183b4ac0f4f619"
+      url "https://github.com/transilluminate/aspero/releases/download/v0.49.0/aspero-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0a6e99c3ed2ec82c8de11e1853e04b38023fb885de467e15409eb7383c988b7f"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
